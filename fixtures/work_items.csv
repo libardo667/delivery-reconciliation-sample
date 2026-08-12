@@ -1,0 +1,5 @@
+work_item_id,external_reference,item_code,requested_quantity
+W-100,REF-ALPHA,ITEM-A,2
+W-101,REF-BRAVO,ITEM-B,1
+W-102,REF-CHARLIE,ITEM-C,3
+W-103,REF-DELTA,ITEM-D,1
